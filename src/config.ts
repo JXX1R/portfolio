@@ -6,7 +6,7 @@ export const site = {
 
 export const GATE_TITLE = "Welcome";
 
-export const INTRO = ["Hi, I'm Jonathan", "This is my site"];
+export const INTRO = ["Jonathan Strambeanu", "Explore my work"];
 
 export interface Segment {
   href?: string;
@@ -15,8 +15,8 @@ export interface Segment {
 
 export const ABOUT: Segment[][] = [
   [
-    { text: "I'm a student at NJIT" },
-    { text: "NJIT", href: "https://example.com" },
+    { text: "I'm a student at " },
+    { text: "NJIT", href: "https://www.njit.edu/" },
     { text: "." },
   ],
   [{ text: "Interested in backend infrastructure, ML, and applied software engineering, and actively looking for internships and collaborative projects primarily with Python." }],
