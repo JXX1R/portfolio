@@ -1,49 +1,39 @@
-/**
- * EVERYTHING YOU NEED TO EDIT IS IN THIS FILE.
- * Replace the placeholders with your own details and commit.
- */
-
 export const site = {
-  name: "Your Name",
-  role: "Your role or major",
-  description: "One sentence about you, shown in search results and link previews.",
+  name: "Jonathan Strambeanu",
+  role: "Computer Science Undergrad @ NJIT",
+  description: "Aspiring Software Engineer",
 };
 
-/** Big particle text on the first screen. Keep it short. */
-export const GATE_TITLE = "portfolio";
+export const GATE_TITLE = "Welcome";
 
-/** The opening animation: one line at a time. */
-export const INTRO = ["Hi, I'm Your Name.", "I build things."];
+export const INTRO = ["Hi, I'm Jonathan", "This is my site"];
 
 export interface Segment {
   href?: string;
   text: string;
 }
 
-/** The two paragraphs on the home screen. Add `href` to make a link. */
 export const ABOUT: Segment[][] = [
   [
-    { text: "I'm a student at " },
-    { text: "Your School", href: "https://example.com" },
+    { text: "I'm a student at NJIT" },
+    { text: "NJIT", href: "https://example.com" },
     { text: "." },
   ],
-  [{ text: "A few lines about what you're learning and what you enjoy." }],
+  [{ text: "Interested in backend infrastructure, ML, and applied software engineering, and actively looking for internships and collaborative projects primarily with Python." }],
 ];
 
-/** Things you fly past when you scroll. Keep titles short. */
 export const PROJECTS: {
   title: string;
   caption: string;
   href?: string;
-  /** Left or right of centre, as a share of screen width. */
   x: number;
 }[] = [
-  { title: "Project One", caption: "What it does, in one line.", href: "https://example.com", x: -0.1 },
-  { title: "Project Two", caption: "What it does, in one line.", x: 0.1 },
-  { title: "Say hello", caption: "you@example.com", href: "mailto:you@example.com", x: 0 },
+  { title: "Chat Cartographer", caption: "Twitch application that allows streamers to interact with chat by creating interactive polls.", href: "https://chat-cartographer.vercel.app/", x: -0.1 },
+  { title: "Trivia Game", caption: "Simple trivia game written in python", href: "https://github.com/JXX1R/CS100/blob/main/triviagame.py", x: 0.1 },
+  { title: "Say hello", caption: "jonremus22@gmail.com", href: "mailto:jonremus22@gmail.com", x: 0 },
 ];
 
 export const LINKS = [
-  { label: "GitHub", href: "https://github.com/your-username" },
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/your-username/" },
+  { label: "GitHub", href: "https://github.com/JXX1R" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/jonathanstr/" },
 ];
