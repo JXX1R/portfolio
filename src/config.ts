@@ -29,7 +29,7 @@ export const PROJECTS: {
 }[] = [
   { title: "Chat Cartographer", caption: "Twitch application that allows streamers to interact with chat by creating interactive polls.", href: "https://chat-cartographer.vercel.app/", x: -0.1 },
   { title: "Trivia Game", caption: "Simple trivia game written in python", href: "https://github.com/JXX1R/CS100/blob/main/triviagame.py", x: 0.1 },
-  { title: "Say hello", caption: "jonremus22@gmail.com", href: "mailto:jonremus22@gmail.com", x: 0 },
+  { title: "More coming soon...", caption: "Contact: jonremus22@gmail.com", href: "mailto:jonremus22@gmail.com", x: 0 },
 ];
 
 export const LINKS = [
