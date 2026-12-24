@@ -15,8 +15,8 @@ export interface Segment {
 
 export const ABOUT: Segment[][] = [
   [
-    { text: "Computer Science Undergrad @ " },
-    { text: "NJIT", href: "https://www.njit.edu/" },
+    { text: "Computer Science Undergrad " },
+    { text: "@NJIT", href: "https://www.njit.edu/" },
     { text: "." },
   ],
   [{ text: "Interested in backend infrastructure, ML, and applied software engineering, and actively looking for internships and collaborative projects primarily with Python." }],
