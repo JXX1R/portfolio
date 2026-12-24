@@ -1,5 +1,5 @@
 export const site = {
-  name: "jstram.vercel.app/",
+  name: "jstram.vercel.app",
   role: "Computer Science Undergrad @ NJIT",
   description: "Aspiring Software Engineer",
 };
