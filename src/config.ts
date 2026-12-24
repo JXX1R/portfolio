@@ -1,6 +1,6 @@
 export const site = {
   name: "jstram.vercel.app",
-  role: "Computer Science Undergrad @ NJIT",
+  role: "Expected Graduation | 2030",
   description: "Aspiring Software Engineer",
 };
 
