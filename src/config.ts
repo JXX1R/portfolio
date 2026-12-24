@@ -1,5 +1,5 @@
 export const site = {
-  name: "Jonathan Strambeanu",
+  name: "jstram.vercel.app/",
   role: "Computer Science Undergrad @ NJIT",
   description: "Aspiring Software Engineer",
 };
@@ -15,7 +15,7 @@ export interface Segment {
 
 export const ABOUT: Segment[][] = [
   [
-    { text: "I'm a student at " },
+    { text: "Computer Science Undergrad @ " },
     { text: "NJIT", href: "https://www.njit.edu/" },
     { text: "." },
   ],
