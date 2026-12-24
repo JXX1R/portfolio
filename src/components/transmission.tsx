@@ -39,8 +39,8 @@ const GRADIENT = `
   animation: tv-glow 2.4s ease-in-out infinite;
 }
 @keyframes tv-glow {
-  0%, 100% { filter: drop-shadow(-0.6px 0 rgba(255,60,110,0.8)) drop-shadow(0.6px 0 rgba(40,220,255,0.8)) drop-shadow(0 0 4px rgba(170,190,255,0.9)) drop-shadow(0 0 10px rgba(140,120,255,0.7)); }
-  50% { filter: drop-shadow(-1px 0 rgba(255,60,110,0.8)) drop-shadow(1px 0 rgba(40,220,255,0.8)) drop-shadow(0 0 6px rgba(190,210,255,1)) drop-shadow(0 0 16px rgba(160,130,255,0.9)); }
+  0%, 100% { filter: drop-shadow(0 0 2px rgba(165,243,252,0.5)) drop-shadow(0 0 5px rgba(148,163,184,0.3)); }
+  50% { filter: drop-shadow(0 0 3px rgba(207,250,254,0.6)) drop-shadow(0 0 7px rgba(160,175,190,0.4)); }
 }
 @keyframes role-shift {
   to { background-position: -200% 0; }
