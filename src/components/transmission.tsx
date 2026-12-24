@@ -35,11 +35,19 @@ const GRADIENT = `
   text-shadow: none;
   filter: drop-shadow(-2px 0 #ff3b5c) drop-shadow(2px 0 #2bd9ff);
 }
+.role-glow {
+  animation: tv-glow 2.4s ease-in-out infinite;
+}
+@keyframes tv-glow {
+  0%, 100% { filter: drop-shadow(-0.6px 0 rgba(255,60,110,0.8)) drop-shadow(0.6px 0 rgba(40,220,255,0.8)) drop-shadow(0 0 4px rgba(170,190,255,0.9)) drop-shadow(0 0 10px rgba(140,120,255,0.7)); }
+  50% { filter: drop-shadow(-1px 0 rgba(255,60,110,0.8)) drop-shadow(1px 0 rgba(40,220,255,0.8)) drop-shadow(0 0 6px rgba(190,210,255,1)) drop-shadow(0 0 16px rgba(160,130,255,0.9)); }
+}
 @keyframes role-shift {
   to { background-position: -200% 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   .role-gradient { animation: none; }
+  .role-glow { animation: none; filter: drop-shadow(0 0 6px rgba(160,160,255,0.9)); }
 }
 `;
 
@@ -53,7 +61,7 @@ function Role() {
     return () => clearInterval(id);
   }, []);
   return (
-    <p>
+    <p className="role-glow">
       <style>{GRADIENT}</style>
       <span className="role-gradient inline-block">
         <SignalText text={ROLES[index]} />
